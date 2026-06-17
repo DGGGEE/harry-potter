@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harry potter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="container">
+
+    <div class="box">
+        <h2>⚡Hogwarts⚡</h2>
+
+        <input id="loginNome" placeholder="Nome">
+        <input id="loginSenha" type="password" placeholder="Senha">
+
+        <button onclick="login()">Entrar</button>
+
+        <p onclick="mostrarCadastro()">Criar conta</p>
+    </div>
+
+</div>
+
+<!-- CADASTRO -->
+<div id="cadastroPage" class="container hidden">
+
+    <div class="box">
+        <h2>🪄 Cadastro</h2>
+
+        <input id="cadNome" placeholder="Nome">
+        <input id="cadSenha" type="password" placeholder="Senha">
+        <input id="cadConfirmar" type="password" placeholder="Confirmar senha">
+
+        <button onclick="cadastrar()">Cadastrar</button>
+
+        <p onclick="mostrarLogin()">Voltar login</p>
+    </div>
+
+</div>
+
+<!-- HOME HARRY POTTER -->
+<div id="homePage" class="hidden">
+
+<header>
+    <h1>⚡ Mundo Harry Potter ⚡</h1>
+    <p>Bem-vindo, <span id="usuario"></span></p>
+    <button onclick="logout()">Sair</button>
+</header>
+
+<div class="hero">
+    <h2>O Mundo Bruxo</h2>
+    <p>Harry Potter é uma história criada por J.K. Rowling.</p>
+</div>
+
+<div class="cards">
+
+    <div class="card">🦁 Grifinória</div>
+    <div class="card">🐍 Sonserina</div>
+    <div class="card">🦅 Corvinal</div>
+    <div class="card">🦡 Lufa-Lufa</div>
+
+</div>
+
+<div class="quiz">
+    <h3>Escolha sua casa</h3>
+
+    <button onclick="casa('Grifinória')">Grifinória</button>
+    <button onclick="casa('Sonserina')">Sonserina</button>
+    <button onclick="casa('Corvinal')">Corvinal</button>
+    <button onclick="casa('Lufa-Lufa')">Lufa-Lufa</button>
+
+    <h2 id="resultado"></h2>
+</div>
+     <button onclick="abrirQuiz()">🧠 Iniciar Quiz de Hogwarts</button>
+
+<div id="quizBox" class="hidden">
+    <h3 id="pergunta"></h3>
+
+    <button onclick="responder(0)" id="alt0"></button>
+    <button onclick="responder(1)" id="alt1"></button>
+    <button onclick="responder(2)" id="alt2"></button>
+    <button onclick="responder(3)" id="alt3"></button>
+
+    <h2 id="resultadoQuiz"></h2>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
